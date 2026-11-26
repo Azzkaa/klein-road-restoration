@@ -1,0 +1,160 @@
+{
+  "files": [
+    {
+      "path": "outputs/lane_geometry/klein_paired_training/final_integrity.json",
+      "sha256": "4b6317e137c20a68bf2fb0a34b8a4515a1cc594c3a34515e75bb5c96baf51f52",
+      "bytes": 268
+    },
+    {
+      "path": "outputs/lane_geometry/klein_requested_example/input_output_labelled.png",
+      "sha256": "938b25bc71b371a3efa702d0403aef314cd2b4378666ad0887ce2177abd70f5b",
+      "bytes": 976576
+    },
+    {
+      "path": "outputs/lane_geometry/klein_requested_prompted/input_output_labelled.png",
+      "sha256": "c1ca60d359aba5d1e598b37310b93d389bfea39f73d73035bae6223a6d2ff9f4",
+      "bytes": 976155
+    },
+    {
+      "path": "work/lane_geometry/audit_klein_cache.py",
+      "sha256": "463984ef3329e356049488998045abb1978cc65096d132b51f87c589c2ea1b4d",
+      "bytes": 2122
+    },
+    {
+      "path": "work/lane_geometry/cache_klein_full.py",
+      "sha256": "ddb6e2afb03bb92e651b4f227dd9c52c894420d3f66ad0785c71a3be4ebb59b4",
+      "bytes": 3148
+    },
+    {
+      "path": "work/lane_geometry/cache_klein_pilot.py",
+      "sha256": "12c45a60b440e679aaf6b0121ad2de2a9f44a6a67fd409b0c9e26cd4f09a1e9d",
+      "bytes": 2982
+    },
+    {
+      "path": "work/lane_geometry/check_klein_lanes.py",
+      "sha256": "ed6647b05eb10542d5dbbf6fcd26e185d6a0f5c4791739dbc22008b8aafb0411",
+      "bytes": 2115
+    },
+    {
+      "path": "work/lane_geometry/composite_klein_review.py",
+      "sha256": "46d7df293ed21d1eb30ec8b4412ed3b2ef2e9264efb5bee1e62d0c4078ce2d4a",
+      "bytes": 1776
+    },
+    {
+      "path": "work/lane_geometry/download_klein_base.py",
+      "sha256": "0dc2ef1131a7c18b59905cb0245bab6e390df54bc84a5b09c3d1b450590b2e36",
+      "bytes": 3193
+    },
+    {
+      "path": "work/lane_geometry/evaluate_klein_final_test.py",
+      "sha256": "28b631415d294a2edabe9055d9fb377da4f85cde3eb7d96b3753aaa002d3dbcf",
+      "bytes": 7277
+    },
+    {
+      "path": "work/lane_geometry/evaluate_klein_paired.py",
+      "sha256": "da9661e2f00b98a16bc32454841ad4edde542a090f24af10372629b541cd0d75",
+      "bytes": 6046
+    },
+    {
+      "path": "work/lane_geometry/evaluate_klein_text_free.py",
+      "sha256": "f6fc6ebc733406a3c04eff0a5670c870b0706f931eb3e9dd5784d3848735b33c",
+      "bytes": 7343
+    },
+    {
+      "path": "work/lane_geometry/generate_klein_requested_example.py",
+      "sha256": "6ea4c94c73a186b49ae1b2cc4b8210e2515ecd953f69077fddc7f0bdbd2bcec0",
+      "bytes": 3933
+    },
+    {
+      "path": "work/lane_geometry/generate_klein_requested_prompted.py",
+      "sha256": "ff588978e74c2bb1a8c4cf8d008ff82113b3dcb08a48eacb7bc7d1599e15bfed",
+      "bytes": 5287
+    },
+    {
+      "path": "work/lane_geometry/klein_comparator.py",
+      "sha256": "89d0baceef61a1b1c3587819456fb5c2f1702bd7cb859229c895a306dbef1007",
+      "bytes": 8115
+    },
+    {
+      "path": "work/lane_geometry/klein_text_free_conditioning.py",
+      "sha256": "1b61859859db0d587afeec2d95b8ddcc88cc63c993430de111e42e61cca8d10c",
+      "bytes": 320
+    },
+    {
+      "path": "work/lane_geometry/measure_klein_geometry_proxy.py",
+      "sha256": "570fac7f6b96931175f59440e000b8e0b3b8646e8c24169fb78236970d15b439",
+      "bytes": 2279
+    },
+    {
+      "path": "work/lane_geometry/probe_klein_lora.py",
+      "sha256": "78e7ad3ff0f55eebf74cc11954d2a4ade063c2ca02ccc6bae81040caf1ffad7b",
+      "bytes": 4373
+    },
+    {
+      "path": "work/lane_geometry/queue_klein_continuation.py",
+      "sha256": "81bbe2aa3cb6928a583981d88dbaf04c293fb97653cde6c5343b20f83558f8f8",
+      "bytes": 1085
+    },
+    {
+      "path": "work/lane_geometry/queue_klein_epoch_evaluation.py",
+      "sha256": "546c31a71bf31d7b1c27ddc84f1db3cef7f473c5253e4c42b91e9674d23d955e",
+      "bytes": 1419
+    },
+    {
+      "path": "work/lane_geometry/queue_klein_epoch_evaluation_fixed.py",
+      "sha256": "546c31a71bf31d7b1c27ddc84f1db3cef7f473c5253e4c42b91e9674d23d955e",
+      "bytes": 1419
+    },
+    {
+      "path": "work/lane_geometry/queue_klein_final_test.py",
+      "sha256": "973a93fe1188d8ca3b8386a9b6b055be701dcc0d288f4a254b83624baa3b5eb7",
+      "bytes": 622
+    },
+    {
+      "path": "work/lane_geometry/queue_klein_pilot_evaluation.py",
+      "sha256": "a5872d0f6f96fca6b7b137800377f7429cfdeb7c738fbbacefc402d5641dc902",
+      "bytes": 796
+    },
+    {
+      "path": "work/lane_geometry/queue_klein_requested_prompted.py",
+      "sha256": "558d7faa63eae3567405217297563fa6c26a01b114a5711718b52a41c7784ddb",
+      "bytes": 675
+    },
+    {
+      "path": "work/lane_geometry/queue_klein_test_scoring.py",
+      "sha256": "d3e4b9fece42ba00889177c8baf5dc42ac311192716e2490fb0c915868d5094d",
+      "bytes": 791
+    },
+    {
+      "path": "work/lane_geometry/queue_klein_text_free.py",
+      "sha256": "4f2a30b5fb1283483c8dc2e180c1720eb3a1673ea7d6d2d87e32c1c2e60f35cb",
+      "bytes": 2434
+    },
+    {
+      "path": "work/lane_geometry/score_klein_final_test.py",
+      "sha256": "716db3046730f6052feea91a2d60004968b437bc401b47e863b52e3a4662c484",
+      "bytes": 3788
+    },
+    {
+      "path": "work/lane_geometry/score_klein_review.py",
+      "sha256": "0132107f7915751eb24403a34dd61402655a8a2a93c3ca4c8ded81f44ae8c6e6",
+      "bytes": 2222
+    },
+    {
+      "path": "work/lane_geometry/train_klein_paired.py",
+      "sha256": "5aa05630f1ec00604335ad263a7f3fc2d00569f37336523f6722228b9b58842a",
+      "bytes": 7662
+    },
+    {
+      "path": "work/lane_geometry/train_klein_paired_before_amp_recovery.py",
+      "sha256": "f62b803164d3ab06eb1ac8538cfb59bfc61da1396f46c62fb70aa1a46482a22d",
+      "bytes": 6419
+    },
+    {
+      "path": "work/lane_geometry/train_klein_text_free.py",
+      "sha256": "013a8df7fb4b184411dad2fad1c4861af4bb45931dbe4ddcbc6485d7c1773de1",
+      "bytes": 8747
+    }
+  ],
+  "excluded": "datasets, annotations, pretrained weights, checkpoints, environments, secrets, internal handoffs; public text paths anonymized"
+}
